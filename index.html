@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#7A121C">
+  <title>The Wedding of Shirly &amp; Eko — Undangan Pernikahan Adat Jawa Klasik</title>
+  <meta name="description" content="Dengan memohon rahmat dan ridho Allah SWT, kami mengundang Anda menghadiri pernikahan Shirly Putri Kusuma &amp; Eko Prasetyo Wibowo. Sabtu, 23 Januari 2027 di Surakarta.">
+
+  <!-- Open Graph untuk pratinjau tautan WhatsApp / Media Sosial -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Wedding of Shirly &amp; Eko">
+  <meta property="og:description" content="Undangan Pernikahan Adat Jawa Klasik — Sabtu, 23 Januari 2027, Keraton Kasunanan Surakarta.">
+  <meta property="og:image" content="assets/images/cover-gunungan.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Great+Vibes&amp;family=Lora:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="is-locked">
+
+  <!-- Background Audio Element -->
+  <audio id="bg-music" src="assets/audio/musik-latar.m4a" loop preload="auto"></audio>
+
+  <!-- Toast Notification Banner -->
+  <div id="toast-banner" class="toast-banner" role="status" aria-live="polite"></div>
+
+  <!-- Mobile-First 9:16 Wedding Invitation Container -->
+  <div class="invitation-shell">
+
+    <!-- =========================================================
+         1. OPENING COVER SCREEN (Locked Splash Gate)
+         ========================================================= -->
+    <section id="cover" class="cover-gate" aria-label="Sampul Undangan Pernikahan">
+      <img src="assets/images/cover-gunungan.jpg" alt="Ilustrasi Gunungan Wayang Jawa Klasik berhias mawar merah marun, melati, dan lili putih" class="cover-bg">
+
+      <header class="cover-pill">
+        <span>Undangan Pernikahan</span>
+      </header>
+
+      <div class="cover-card-wrap">
+        <div class="cover-card">
+          <p class="font-script script-title">The Wedding of</p>
+          <h1 class="font-display couple-title">Shirly &amp; Eko</h1>
+
+          <div class="gold-rule" aria-hidden="true"></div>
+
+          <p class="guest-label">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+          <p id="guest-name-display" class="guest-name">Raden Mas Arya &amp; Keluarga</p>
+
+          <button id="open-invitation-btn" type="button" class="btn-primary">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 8l8-5 8 5v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8z"/>
+              <path d="M4 8l8 5 8-5"/>
+            </svg>
+            <span>Buka Undangan</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MAIN INVITATION CONTENT
+         ========================================================= -->
+    <main id="main-content" class="main-content">
+
+      <!-- =========================================================
+           2. HERO SECTION
+           ========================================================= -->
+      <section id="hero" class="hero-section" aria-label="Halaman Utama Undangan">
+        <img src="assets/images/hero-joglo.jpg" alt="Gerbang lengkung Jawa dengan tirai beludru merah marun, lampu gantung kristal, janur kuning, dan Rumah Joglo klasik" class="hero-bg">
+
+        <div class="hero-scrim">
+          <span class="font-script script-title">The Wedding of</span>
+          <h2 class="font-display couple-title">Shirly &amp; Eko</h2>
+
+          <div class="ornament-divider" aria-hidden="true">
+            <span class="line"></span>
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 3c2 3.2 2.8 5.9 2.8 8.3A2.8 2.8 0 0 1 12 14.1a2.8 2.8 0 0 1-2.8-2.8C9.2 8.9 10 6.2 12 3zm-6.8 5c2.7 1.1 4.4 2.7 5.2 4.9a3 3 0 0 1-3.3 2.5C5.2 15 4.2 12.1 5.2 8zm13.6 0c1 4.1 0 7-1.9 7.4a3 3 0 0 1-3.3-2.5c.8-2.2 2.5-3.8 5.2-4.9zM12 15.6c2.4 0 4.4 1.3 5.2 3.4H6.8c.8-2.1 2.8-3.4 5.2-3.4z"/>
+            </svg>
+            <span class="line"></span>
+          </div>
+
+          <p class="hero-date tabular-nums">Sabtu, 23 Januari 2027</p>
+          <p class="hero-venue">Keraton Kasunanan, Surakarta</p>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           3. COUPLE PROFILE SECTION
+           ========================================================= -->
+      <section id="mempelai" class="content-section">
+        <article class="heirloom-card quote-card">
+          <svg class="corner-flourish tl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M3 12C3 7 7 3 12 3M3 8C5 6 6 5 8 3" stroke-linecap="round"/>
+          </svg>
+          <svg class="corner-flourish tr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M21 12C21 7 17 3 12 3M21 8C19 6 18 5 16 3" stroke-linecap="round"/>
+          </svg>
+
+          <h2 class="font-headline card-heading">Assalamu&#39;alaikum Wr. Wb.</h2>
+          <p class="quote-text">
+            &ldquo;Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri, supaya kamu cenderung dan merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang.&rdquo;
+          </p>
+          <span class="quote-source">&mdash; QS. Ar-Rum Ayat 21 &mdash;</span>
+        </article>
+
+        <div class="section-header">
+          <span class="font-script script-title">Mempelai Berbahagia</span>
+          <h2 class="font-headline section-heading">Putra &amp; Putri Pilihan</h2>
+          <p class="section-subtitle">
+            Dengan memohon rahmat dan ridho Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri pernikahan kami:
+          </p>
+        </div>
+
+        <article class="heirloom-card profile-card">
+          <div class="portrait-frame">
+            <img src="assets/images/bride-shirly.jpg" alt="Potret Mempelai Wanita Shirly Putri Kusuma dalam busana kebaya Jawa klasik">
+          </div>
+          <div class="profile-meta">
+            <span class="profile-role">Mempelai Wanita</span>
+            <h3 class="font-headline profile-name">Shirly Putri Kusuma, S.Ars.</h3>
+            <p class="profile-parents">
+              Putri kedua dari Bapak H. Bambang Kusuma<br>&amp; Ibu Hj. Ratna Dewi
+            </p>
+          </div>
+        </article>
+
+        <div class="ampersand-divider" aria-hidden="true">
+          <span class="line"></span>
+          <span class="font-script script-title">&amp;</span>
+          <span class="line"></span>
+        </div>
+
+        <article class="heirloom-card profile-card">
+          <div class="portrait-frame">
+            <img src="assets/images/groom-eko.jpg" alt="Potret Mempelai Pria Eko Prasetyo Wibowo dalam busana beskap Jawa klasik">
+          </div>
+          <div class="profile-meta">
+            <span class="profile-role">Mempelai Pria</span>
+            <h3 class="font-headline profile-name">Eko Prasetyo Wibowo, S.T.</h3>
+            <p class="profile-parents">
+              Putra sulung dari Bapak H. Suharto Wibowo<br>&amp; Ibu Hj. Sri Mulyani
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <!-- =========================================================
+           4. EVENT SCHEDULE & COUNTDOWN SECTION
+           ========================================================= -->
+      <section id="acara" class="content-section with-border">
+        <div class="section-header">
+          <span class="font-script script-title">Menuju Hari Bahagia</span>
+          <h2 class="font-headline section-heading">Rangkaian Acara</h2>
+        </div>
+
+        <div class="countdown-wrap" aria-label="Hitung mundur hari pernikahan">
+          <div class="countdown-grid">
+            <div class="countdown-box">
+              <span id="cd-days" class="countdown-value tabular-nums">00</span>
+              <span class="countdown-unit">Hari</span>
+            </div>
+            <div class="countdown-box">
+              <span id="cd-hours" class="countdown-value tabular-nums">00</span>
+              <span class="countdown-unit">Jam</span>
+            </div>
+            <div class="countdown-box">
+              <span id="cd-minutes" class="countdown-value tabular-nums">00</span>
+              <span class="countdown-unit">Menit</span>
+            </div>
+            <div class="countdown-box">
+              <span id="cd-seconds" class="countdown-value tabular-nums">00</span>
+              <span class="countdown-unit">Detik</span>
+            </div>
+          </div>
+          <p id="countdown-status" class="countdown-status" hidden></p>
+        </div>
+
+        <div class="event-list">
+          <article class="heirloom-card arch-card event-card">
+            <header class="event-header">
+              <svg class="icon-lg event-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 21s-6.5-4.35-9-8.5C1.2 9.4 2.8 5.5 6.4 5.1c2-.2 3.8.8 5.6 2.7 1.8-1.9 3.6-2.9 5.6-2.7 3.6.4 5.2 4.3 3.4 7.4-2.5 4.15-9 8.5-9 8.5z"/>
+              </svg>
+              <h3 class="font-headline section-heading">Akad Nikah</h3>
+            </header>
+            <div class="event-details">
+              <p class="event-date tabular-nums">Sabtu, 23 Januari 2027</p>
+              <p class="event-time tabular-nums">08:00 &ndash; 10:00 WIB</p>
+              <p class="event-location">
+                Pendopo Agung Keraton Kasunanan<br>Jl. Sidikoro, Baluwarti, Surakarta
+              </p>
+            </div>
+            <footer>
+              <a href="https://maps.google.com/?q=Keraton+Kasunanan+Surakarta" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"/>
+                  <circle cx="12" cy="11" r="2.2"/>
+                </svg>
+                <span>Buka Google Maps</span>
+              </a>
+            </footer>
+          </article>
+
+          <article class="heirloom-card arch-card event-card">
+            <header class="event-header">
+              <svg class="icon-lg event-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 13l4 4L19 7"/>
+                <circle cx="12" cy="12" r="9"/>
+              </svg>
+              <h3 class="font-headline section-heading">Resepsi</h3>
+            </header>
+            <div class="event-details">
+              <p class="event-date tabular-nums">Sabtu, 23 Januari 2027</p>
+              <p class="event-time tabular-nums">11:00 &ndash; 15:00 WIB</p>
+              <p class="event-location">
+                Ballroom Dalem Pangeran<br>Jl. Slamet Riyadi No. 214, Surakarta
+              </p>
+            </div>
+            <footer>
+              <a href="https://maps.google.com/?q=Jalan+Slamet+Riyadi+Surakarta" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"/>
+                  <circle cx="12" cy="11" r="2.2"/>
+                </svg>
+                <span>Buka Google Maps</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           5. GALLERY & DIGITAL ENVELOPE SECTION
+           ========================================================= -->
+      <section id="galeri" class="content-section with-border">
+        <div class="section-header">
+          <span class="font-script script-title">Kenangan Abadi</span>
+          <h2 class="font-headline section-heading">Galeri Foto</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <button type="button" class="gallery-trigger" aria-label="Perbesar foto Shirly dan Eko di bawah pendopo Joglo">
+              <img src="assets/images/gallery-1.jpg" alt="Shirly dan Eko berdiri di bawah pendopo kayu jati Joglo klasik" loading="lazy">
+            </button>
+          </figure>
+          <figure class="gallery-item">
+            <button type="button" class="gallery-trigger" aria-label="Perbesar foto detail tangan berhias untaian melati dan cincin">
+              <img src="assets/images/gallery-2.jpg" alt="Detail tangan berhias untaian melati dan cincin emas antik" loading="lazy">
+            </button>
+          </figure>
+          <figure class="gallery-item">
+            <button type="button" class="gallery-trigger" aria-label="Perbesar foto berjalan bersama di taman keraton">
+              <img src="assets/images/gallery-3.jpg" alt="Berjalan bersama di taman keraton dengan bunga lili putih" loading="lazy">
+            </button>
+          </figure>
+          <figure class="gallery-item">
+            <button type="button" class="gallery-trigger" aria-label="Perbesar foto potret duduk di kursi ukir jati antik">
+              <img src="assets/images/gallery-4.jpg" alt="Potret duduk di kursi ukir jati antik dalam busana adat Jawa" loading="lazy">
+            </button>
+          </figure>
+        </div>
+
+        <article class="heirloom-card gift-card">
+          <header class="section-header">
+            <svg class="icon-lg event-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="8" width="18" height="13" rx="2"/>
+              <path d="M12 8v13M3 12h18"/>
+              <path d="M12 8c-1.5-2.5-4.5-2.5-4.5-.5S10 8 12 8zm0 0c1.5-2.5 4.5-2.5 4.5-.5S14 8 12 8z"/>
+            </svg>
+            <h3 class="font-headline card-heading">Amplop Digital</h3>
+            <p class="section-subtitle">
+              Doa restu Anda merupakan karunia terindah bagi kami. Namun apabila ingin memberikan tanda kasih, dapat disalurkan melalui rekening berikut:
+            </p>
+          </header>
+
+          <div class="gift-accounts">
+            <div class="bank-box">
+              <span class="bank-name">Bank Mandiri</span>
+              <p class="bank-number tabular-nums">1370 0192 8475 2</p>
+              <span class="bank-holder">a.n. Shirly Putri Kusuma</span>
+              <button type="button" class="btn-copy" data-copy-account="1370019284752" data-bank-name="Bank Mandiri">
+                <svg class="icon copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                <svg class="icon check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+                  <path d="M20 6L9 17l-5-5"/>
+                </svg>
+                <span class="copy-btn-label">Salin Nomor Rekening</span>
+              </button>
+            </div>
+
+            <div class="bank-box">
+              <span class="bank-name">Bank BCA</span>
+              <p class="bank-number tabular-nums">0153 8842 19</p>
+              <span class="bank-holder">a.n. Eko Prasetyo Wibowo</span>
+              <button type="button" class="btn-copy" data-copy-account="0153884219" data-bank-name="Bank BCA">
+                <svg class="icon copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                <svg class="icon check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+                  <path d="M20 6L9 17l-5-5"/>
+                </svg>
+                <span class="copy-btn-label">Salin Nomor Rekening</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- =========================================================
+           6. RSVP & GUESTBOOK SECTION
+           ========================================================= -->
+      <section id="rsvp" class="content-section with-border">
+        <div class="section-header">
+          <span class="font-script script-title">Konfirmasi &amp; Restu</span>
+          <h2 class="font-headline section-heading">RSVP &amp; Ucapan &amp; Doa</h2>
+        </div>
+
+        <form id="rsvp-form" class="heirloom-card rsvp-form">
+          <label class="form-field">
+            <span class="form-label">Nama Lengkap</span>
+            <input id="rsvp-name" type="text" required maxlength="80" placeholder="Contoh: Ibu Kartini Wijaya" class="form-control">
+          </label>
+
+          <label class="form-field">
+            <span class="form-label">Konfirmasi Kehadiran</span>
+            <select id="rsvp-attendance" class="form-control">
+              <option value="Hadir">InsyaAllah Hadir</option>
+              <option value="Berhalangan">Maaf, Berhalangan Hadir</option>
+            </select>
+          </label>
+
+          <label class="form-field">
+            <span class="form-label">Ucapan &amp; Doa</span>
+            <textarea id="rsvp-message" rows="3" required maxlength="400" placeholder="Tuliskan doa terbaik untuk kedua mempelai..." class="form-control"></textarea>
+          </label>
+
+          <button type="submit" class="btn-primary btn-full">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 2L11 13"/>
+              <path d="M22 2l-7 20-4-9-9-4 20-7z"/>
+            </svg>
+            <span>Kirim Ucapan</span>
+          </button>
+        </form>
+
+        <div class="guestbook-wrap">
+          <h3 class="font-headline card-heading guestbook-title">Doa Restu Tamu</h3>
+          <div id="guestbook-list" class="guestbook-list">
+            <article class="wish-card">
+              <div class="wish-header">
+                <h4 class="wish-author">Keluarga Besar Hendro S.</h4>
+                <span class="wish-badge">Hadir</span>
+              </div>
+              <p class="wish-body">
+                Selamat menempuh hidup baru untuk Shirly &amp; Eko. Semoga menjadi keluarga yang sakinah, mawaddah, warahmah selamanya.
+              </p>
+            </article>
+
+            <article class="wish-card">
+              <div class="wish-header">
+                <h4 class="wish-author">dr. Larasati &amp; Pasangan</h4>
+                <span class="wish-badge">Hadir</span>
+              </div>
+              <p class="wish-body">
+                Indah sekali adat Jawanya! Turut berbahagia dan insyaAllah kami hadir di Pendopo Agung nanti.
+              </p>
+            </article>
+
+            <article class="wish-card">
+              <div class="wish-header">
+                <h4 class="wish-author">Bapak Agus Purnomo</h4>
+                <span class="wish-badge">Hadir</span>
+              </div>
+              <p class="wish-body">
+                Barakallahu lakuma wa baraka &#39;alaikuma wa jama&#39;a bainakuma fi khair. Doa terbaik dari Yogyakarta.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <footer class="closing-footer">
+        <span class="font-script script-title">Shirly &amp; Eko</span>
+        <p class="closing-note">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+      </footer>
+    </main>
+
+    <!-- =========================================================
+         7. FLOATING MUSIC TOGGLE & BOTTOM NAVIGATION BAR
+         ========================================================= -->
+    <div class="floating-dock">
+      <button id="music-toggle-btn" type="button" class="music-btn" aria-label="Putar musik latar" aria-pressed="false">
+        <svg id="music-icon-note" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 18V5l12-2v13"/>
+          <circle cx="6" cy="18" r="3"/>
+          <circle cx="18" cy="16" r="3"/>
+        </svg>
+        <svg id="music-icon-disc" class="icon music-icon-disc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+          <circle cx="12" cy="12" r="9"/>
+          <circle cx="12" cy="12" r="2.5"/>
+          <path d="M12 3a9 9 0 0 1 6.36 2.64"/>
+        </svg>
+      </button>
+
+      <nav class="bottom-nav" aria-label="Navigasi Undangan">
+        <ul>
+          <li>
+            <a href="#hero" class="is-active">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z"/>
+              </svg>
+              <span class="nav-text">Home</span>
+            </a>
+          </li>
+          <li>
+            <a href="#mempelai">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 21s-6.5-4.35-9-8.5C1.2 9.4 2.8 5.5 6.4 5.1c2-.2 3.8.8 5.6 2.7 1.8-1.9 3.6-2.9 5.6-2.7 3.6.4 5.2 4.3 3.4 7.4-2.5 4.15-9 8.5-9 8.5z"/>
+              </svg>
+              <span class="nav-text">Mempelai</span>
+            </a>
+          </li>
+          <li>
+            <a href="#acara">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2"/>
+                <path d="M16 2v4M8 2v4M3 10h18"/>
+              </svg>
+              <span class="nav-text">Acara</span>
+            </a>
+          </li>
+          <li>
+            <a href="#galeri">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <circle cx="8.5" cy="8.5" r="1.5"/>
+                <path d="M21 15l-5-5L5 21"/>
+              </svg>
+              <span class="nav-text">Galeri</span>
+            </a>
+          </li>
+          <li>
+            <a href="#rsvp">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+              <span class="nav-text">RSVP</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+  </div>
+
+  <!-- Gallery Lightbox Modal -->
+  <div id="gallery-lightbox" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Pratinjau Foto Galeri" hidden>
+    <div class="lightbox-content">
+      <button id="lightbox-close" type="button" class="lightbox-close" aria-label="Tutup foto">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+      <img id="lightbox-image" src="" alt="">
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
